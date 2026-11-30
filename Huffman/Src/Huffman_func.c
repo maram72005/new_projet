@@ -12,5 +12,8 @@
 #include "Huffman_func.h"
 
 void occurence(uint8_t* chaine, uint32_t tab[256]){
-
+  uint16_t i = 0;
+	while(chaine[i]!= '\0'){
+		tab[chaine]
+	}
 }
